@@ -2,7 +2,7 @@
   "name": "КАПИ-МИР 2027",
   "short_name": "КАПИ-МИР",
   "start_url": "index.html",
-  "display": "fullscreen",
+  "display": "standalone",
   "orientation": "landscape",
   "background_color": "#020617",
   "theme_color": "#020617",
